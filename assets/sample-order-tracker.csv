@@ -1,0 +1,6 @@
+Order ID,Item,Quantity,Status,Next action
+ORD-001,Desk organizer,2,Complete,Archive record
+ORD-002,Notebook set,5,Processing,Confirm fulfillment
+ORD-003,Pen holder,1,Complete,Archive record
+ORD-004,Storage box,3,For review,Verify order information
+ORD-005,Desk mat,2,Processing,Follow up on dispatch
